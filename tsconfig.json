@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": ["src/shared/*"],
+      "@components/*": ["src/shared/components/*"],
+      "@modules/*": ["src/modules/*"],
+      "@services/*": ["src/shared/services/*"],
+      "@hooks/*": ["src/shared/hooks/*"],
+      "@store": ["src/store/index.ts"],
+      "@store/*": ["src/store/*"], 
+      "@styles/*": ["src/styles/*"],
+      "@themes/*": ["src/themes/*"],
+    },
+  },
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
